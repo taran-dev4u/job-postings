@@ -156,7 +156,7 @@
 </head>
 <body>
 <main>
-  <div class="updated">Last updated: December 11, 2026, 4:32 AM EST</div>
+  <div class="updated">Last updated: December 11, 2026, 4:33 AM EST</div>
   <div class="topbar">
     <div>
       <h1>Job Postings</h1>
@@ -207,7 +207,7 @@
         <option value="company">Company A–Z</option>
         <option value="title">Title A–Z</option>
       </select>
-      <select id="status" aria-label="Filter by your status">
+      <select id="statusFilter" aria-label="Filter by your status">
         <option value="">Any status</option>
         <option value="applied">Applied</option>
         <option value="none">Not applied</option>
@@ -448,7 +448,7 @@ function updateThemeBtn() {
   document.getElementById("type").addEventListener("change", function (e) { state.type = e.target.value; state.page = 1; render(); });
   document.getElementById("window").addEventListener("change", function (e) { state.windowDays = parseInt(e.target.value, 10) || 0; state.page = 1; render(); });
   document.getElementById("sort").addEventListener("change", function (e) { state.sort = e.target.value; state.page = 1; render(); });
-  document.getElementById("status").addEventListener("change", function (e) { state.status = e.target.value; state.page = 1; render(); });
+  document.getElementById("statusFilter").addEventListener("change", function (e) { state.status = e.target.value; state.page = 1; render(); });
   document.getElementById("newOnly").addEventListener("change", function (e) { state.newOnly = e.target.checked; state.page = 1; render(); });
   document.getElementById("hideDismissed").addEventListener("change", function (e) { state.hideDismissed = e.target.checked; state.page = 1; render(); });
   document.getElementById("list").addEventListener("click", function (e) {
